@@ -1,6 +1,6 @@
 Welcome to the 2utf8 wiki!
 
-![image](https://github.com/user-attachments/assets/b98f4274-fe96-4e5b-8781-02ed675ef684)
+![ToUtf8](https://github.com/user-attachments/assets/33d1b890-3a8b-4b56-a8ff-94875bc3d0aa)
 
 There are cases when old Java files contain multiple encodings — for example, a single file might include both Windows-1251 and UTF-8. In such situations, converting the file to one specific encoding often results in some lines being properly converted while others become corrupted. This plugin helps resolve such issues by safely converting Java files (or entire folders containing Java files) to UTF-8 only.
 
